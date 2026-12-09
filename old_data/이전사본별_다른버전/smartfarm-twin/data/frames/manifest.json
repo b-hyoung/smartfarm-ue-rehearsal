@@ -1,0 +1,108 @@
+{
+  "source": "MOCK-live (수식 예측, AC=4.00,2.00, 조명 60% — 대리모델로 교체 예정)",
+  "solver": "field model (src/predict_mock.py)",
+  "room_m": {
+    "Lx": 8.0,
+    "Ly": 5.7,
+    "Lz": 2.7
+  },
+  "ac": {
+    "centre_ue_m": [
+      4.0,
+      2.0,
+      2.7
+    ]
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 1,
+      "time_s": 60.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 2,
+      "time_s": 130.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 3,
+      "time_s": 190.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 4,
+      "time_s": 260.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 5,
+      "time_s": 320.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 6,
+      "time_s": 390.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 7,
+      "time_s": 450.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 8,
+      "time_s": 510.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 9,
+      "time_s": 580.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 10,
+      "time_s": 640.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 11,
+      "time_s": 710.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 12,
+      "time_s": 770.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 13,
+      "time_s": 840.0,
+      "points": 0,
+      "file": ""
+    },
+    {
+      "frame": 14,
+      "time_s": 900.0,
+      "points": 0,
+      "file": ""
+    }
+  ]
+}
