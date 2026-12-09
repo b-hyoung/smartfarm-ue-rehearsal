@@ -1,0 +1,80 @@
+{
+  "source_kind": "legacy_CFD_full_volume",
+  "case": "11_S3",
+  "time_s": 450,
+  "physical_validation": false,
+  "known_boundary_errors": [
+    "E-004 AC vertical discharge",
+    "E-005 AC slot area doubled",
+    "E-006 shelf fixed-temperature heat input"
+  ],
+  "source_file": "/work/case_11_S3/VTK/work_0/internal.vtu",
+  "source_sha256": "e8787c81960e258b64c0bc241369899f0c6f41fc3f4ca9833125ce728a47fe74",
+  "cells": 177488,
+  "source_bounds_cfd_m": [
+    -4.001570224761963,
+    4.001570224761963,
+    0.0,
+    5.699999809265137,
+    0.0,
+    2.700000047683716
+  ],
+  "source_speed_max": 3.379962921142578,
+  "grid_shape": [
+    160,
+    114,
+    54
+  ],
+  "voxel_m": 0.05,
+  "valid_voxels": 773540,
+  "empty_voxels": 211420,
+  "speed_max": 3.032148599624634,
+  "encoding": {
+    "grid": "data",
+    "R": "speed_m_s / 4.0",
+    "G": "independent valid-data support mask",
+    "B": "0",
+    "color_range_m_s": [
+      0,
+      4
+    ]
+  },
+  "coordinate_transform": "CFD x + 4m then xyz *100; VDB voxel origin at (2.5,2.5,2.5) cm",
+  "resampling": "VTK cell-to-point then linear probe at voxel centres; no extrapolation; boundary differences versus OpenFOAM remain",
+  "roundtrip_exact": true,
+  "slices": [
+    {
+      "name": "lower",
+      "z_m": 0.675,
+      "speed_min": 0.0,
+      "speed_max": 2.7578907012939453,
+      "valid": 19179,
+      "points": 19521,
+      "x_cfd": [
+        -1.2,
+        1.2
+      ],
+      "y": [
+        1.6,
+        2.4
+      ]
+    },
+    {
+      "name": "upper",
+      "z_m": 1.475,
+      "speed_min": 0.0,
+      "speed_max": 2.834947109222412,
+      "valid": 19179,
+      "points": 19521,
+      "x_cfd": [
+        -1.2,
+        1.2
+      ],
+      "y": [
+        1.6,
+        2.4
+      ]
+    }
+  ],
+  "diagnostic_only": "diagnostic_only.vdb: synthetic asymmetric cuboids, not CFD"
+}
